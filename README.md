@@ -7,6 +7,8 @@ A random password generator built with React, with adjustable length, optional n
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-4-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![Status](https://img.shields.io/badge/status-learning%20project-lightgrey?style=flat)
 
+**Live demo:** https://parthu0030.github.io/react-password-generator/
+
 ## Overview
 
 Practice project for the React hooks `useState`, `useCallback`, `useEffect` and `useRef`.
@@ -39,6 +41,12 @@ npm run dev        # starts Vite on http://localhost:5173
 ```
 
 Other scripts: `npm run build` (production build to `dist/`), `npm run preview`, `npm run lint`.
+
+## Deployment
+
+Every push to `main` is built and published to GitHub Pages by
+[`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml). The workflow passes
+`--base=/<repo-name>/` to `vite build`, so the local dev server is unaffected.
 
 ## Known limitations
 
